@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-:HL["/_next/static/chunks/2-q0n5plgoj98.css","style"]
+:HL["/_next/static/chunks/1sbxukhci-66y.css","style"]
 :HL["/_next/static/chunks/02wy0l45z85uh.css","style"]
 2:Ta90,
       :root,
@@ -70,7 +70,7 @@
     5:X
 8:X
 8:C
-0:{"buildId":"tLYnEY8q4ve3DWU7z6uwN","data":[{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2-q0n5plgoj98.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/02wy0l45z85uh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0fijzedt7aysf.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/21oeb7qk74kpj.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"system","children":[["$","head",null,{"children":[["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6770354038"}],["$","link",null,{"rel":"icon","href":"/favicon.png","type":"image/png","sizes":"48x48"}],["$","style",null,{"children":"$2"}]]}],"$L3"]}]]}],"isPartial":"$@4","staleTime":"$5","varyParams":null},{"rsc":"$L6","isPartial":"$@7","staleTime":"$5","varyParams":"$8"}],"isUpgradeableISRFallback":false,"a":"$@9","rootVaryParams":null,"needsRuntimeRequest":"$@a"}
+0:{"buildId":"axYRhMs4HJPobax6ICOnU","data":[{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1sbxukhci-66y.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/02wy0l45z85uh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0fijzedt7aysf.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/21oeb7qk74kpj.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"system","children":[["$","head",null,{"children":[["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6770354038"}],["$","link",null,{"rel":"icon","href":"/favicon.png","type":"image/png","sizes":"48x48"}],["$","style",null,{"children":"$2"}]]}],"$L3"]}]]}],"isPartial":"$@4","staleTime":"$5","varyParams":null},{"rsc":"$L6","isPartial":"$@7","staleTime":"$5","varyParams":"$8"}],"isUpgradeableISRFallback":false,"a":"$@9","rootVaryParams":null,"needsRuntimeRequest":"$@a"}
 b:I[2913,["/_next/static/chunks/0fijzedt7aysf.js","/_next/static/chunks/21oeb7qk74kpj.js"],"ThemeProvider"]
 c:I[805,["/_next/static/chunks/0fijzedt7aysf.js","/_next/static/chunks/21oeb7qk74kpj.js"],"Navbar"]
 d:I[70417,["/_next/static/chunks/0fijzedt7aysf.js","/_next/static/chunks/21oeb7qk74kpj.js"],"AppIcon"]
