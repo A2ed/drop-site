@@ -1,0 +1,23 @@
+# Drop — drop. save anything
+
+> Drop is Aiden Arnold’s iPhone and iPad app for collecting links, screenshots and notes. Saving and sharing selected collections through iCloud are free. Optional Drop Pro subscriptions add cloud AI.
+
+## Product
+
+- [Drop](https://dropanything.app/) — Features and App Store screenshots.
+- [App Store](https://apps.apple.com/app/id6770354038) — Apple’s listing for version 1.0.1.
+- [Pricing](https://dropanything.app/pricing/) — Free features, monthly and yearly Pro prices by storefront, device requirements and billing.
+- [Support](https://dropanything.app/support/) — Sharing permissions, sync, purchases and Chat.
+- [Privacy](https://dropanything.app/privacy/) — Local storage, iCloud, cloud AI consent, providers and retention.
+- [Release notes](https://dropanything.app/release-notes/) — Published updates.
+
+## Decisions and examples
+
+- [Compare shared bookmark options](https://dropanything.app/guides/drop-vs-raindrop-apple-notes/) — Drop, Raindrop.io and Apple Notes.
+- [Compare saved links with AI](https://dropanything.app/guides/compare-saved-links-with-ai-iphone/) — A worked example and privacy limits.
+- [iPhone guides and free browser tools](https://dropanything.app/guides/) — Safari, screenshots, sharing, trip planning and bookmark cleanup.
+
+## العربية
+
+- [تطبيق Drop](https://dropanything.app/ar/) — واجهة التطبيق بالإنجليزية.
+- [الأسعار والميزات المجانية](https://dropanything.app/ar/pricing/)
