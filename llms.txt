@@ -1,10 +1,10 @@
 # Drop — drop. save anything
 
-> Drop is Aiden Arnold’s iPhone and iPad app for collecting links, screenshots and notes. Saving and sharing selected collections through iCloud are free. Optional Drop Pro subscriptions add cloud AI.
+> Drop is Aiden Arnold’s AI memory bank for iPhone and iPad. Users choose which links, screenshots and notes to save. Saving and sharing editable collections through iCloud are free. Chat can answer questions with Apple Intelligence on compatible devices or show a local search summary. Cloud AI requires Drop Pro and permission.
 
 ## Product
 
-- [Drop](https://dropanything.app/) — Features and App Store screenshots.
+- [Drop](https://dropanything.app/) — Memory bank features, an illustrative example and App Store screenshots.
 - [App Store](https://apps.apple.com/app/id6770354038) — Apple’s listing for version 1.0.1.
 - [Pricing](https://dropanything.app/pricing/) — Free features, monthly and yearly Pro prices by storefront, device requirements and billing.
 - [Support](https://dropanything.app/support/) — Sharing permissions, sync, purchases and Chat.
