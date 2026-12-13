@@ -13,6 +13,10 @@
 
 ## Decisions and examples
 
+- [How to organize screenshots on iPhone](https://dropanything.app/guides/organize-screenshots-iphone/)
+- [Do you need an AI bookmark manager on iPhone?](https://dropanything.app/guides/ai-bookmark-manager-iphone/)
+- [How to save Instagram and TikTok links together on iPhone](https://dropanything.app/guides/save-social-posts-iphone/)
+- [mymind alternatives for iPhone: Drop and Raindrop.io](https://dropanything.app/guides/mymind-alternatives-iphone/)
 - [Compare shared bookmark options](https://dropanything.app/guides/drop-vs-raindrop-apple-notes/) — Drop, Raindrop.io and Apple Notes.
 - [Compare saved links with AI](https://dropanything.app/guides/compare-saved-links-with-ai-iphone/) — A worked example and privacy limits.
 - [iPhone guides and free browser tools](https://dropanything.app/guides/) — Safari, screenshots, sharing, trip planning and bookmark cleanup.
