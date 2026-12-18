@@ -12,6 +12,7 @@
 - [Release notes](https://dropanything.app/release-notes/) — Published updates.
 
 ## Decisions and examples
+- [Free iPhone bookmark manager with shared collections and iCloud sync](https://dropanything.app/guides/free-icloud-bookmark-manager-iphone/) — Both people can edit in Drop for free. Each needs their own Apple Account with iCloud Drive enabled.
 
 - [How to organize screenshots on iPhone](https://dropanything.app/guides/organize-screenshots-iphone/)
 - [Do you need an AI bookmark manager on iPhone?](https://dropanything.app/guides/ai-bookmark-manager-iphone/)
