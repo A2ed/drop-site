@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/2e2n0wy891_-d.js"],"default"]
+3:I[37457,["/_next/static/chunks/2e2n0wy891_-d.js"],"default"]
+a:I[68027,[],"default",1]
+:HL["/_next/static/chunks/0xadyejl0yf1s.css","style"]
+:HL["/_next/static/chunks/1en9xscnugud5.css","style"]
+:HL["/_next/static/media/geist_latin-s.p.20f3xrkj613ah.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:Tac6,
+      :root,
+      :root[data-theme="light"] {
+        color-scheme: light;
+        --color-scheme: light;
+        --color-text-primary: oklch(17.61% 0 145.33deg);
+--color-text-secondary: oklch(45.87% 0.01 139.34deg);
+--color-fill-0: oklch(100% 0 none);
+--color-fill-1: oklch(97.26% 0 106deg);
+--color-fill-2: oklch(94.12% 0.01 117.66deg);
+--color-fill-3: oklch(90.04% 0.01 121.46deg);
+--color-accent-brand: oklch(39.75% 0.06 166.1deg);
+--color-accent-orange: oklch(75.33% 0.17 55.71deg);
+--color-accent-green: oklch(73.03% 0.19 147.44deg);
+--color-accent-red: oklch(65.42% 0.23 28.66deg);
+--color-accent-blue: oklch(60.27% 0.22 257.42deg);
+--color-accent-indigo: oklch(52.94% 0.19 278.34deg);
+--color-accent-mint: oklch(74.81% 0.13 189.02deg);
+--color-accent-purple: oklch(61.49% 0.21 312.42deg);
+--color-accent-pink: oklch(64.97% 0.24 17.9deg);
+--color-text-accent-brand: oklch(100% 0 none);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --color-scheme: dark;
+          --color-text-primary: oklch(97.46% 0.01 286.46deg);
+--color-text-secondary: oklch(74.44% 0.02 292.05deg);
+--color-fill-0: oklch(18.96% 0.01 285.21deg);
+--color-fill-1: oklch(13.03% 0.01 285.36deg);
+--color-fill-2: oklch(23.48% 0.02 285.02deg);
+--color-fill-3: oklch(33.39% 0.02 285.23deg);
+--color-accent-brand: oklch(80.83% 0.11 294.15deg);
+--color-accent-orange: oklch(76.19% 0.17 57.05deg);
+--color-accent-green: oklch(75.55% 0.21 146.98deg);
+--color-accent-red: oklch(66.33% 0.22 28.29deg);
+--color-accent-blue: oklch(62.42% 0.21 255.48deg);
+--color-accent-indigo: oklch(55.64% 0.2 278.15deg);
+--color-accent-mint: oklch(85.14% 0.11 192.43deg);
+--color-accent-purple: oklch(65.6% 0.23 312.43deg);
+--color-accent-pink: oklch(65.77% 0.23 16.02deg);
+--color-text-accent-brand: oklch(0% 0 none);
+        }
+      }
+
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --color-scheme: dark;
+        --color-text-primary: oklch(97.46% 0.01 286.46deg);
+--color-text-secondary: oklch(74.44% 0.02 292.05deg);
+--color-fill-0: oklch(18.96% 0.01 285.21deg);
+--color-fill-1: oklch(13.03% 0.01 285.36deg);
+--color-fill-2: oklch(23.48% 0.02 285.02deg);
+--color-fill-3: oklch(33.39% 0.02 285.23deg);
+--color-accent-brand: oklch(80.83% 0.11 294.15deg);
+--color-accent-orange: oklch(76.19% 0.17 57.05deg);
+--color-accent-green: oklch(75.55% 0.21 146.98deg);
+--color-accent-red: oklch(66.33% 0.22 28.29deg);
+--color-accent-blue: oklch(62.42% 0.21 255.48deg);
+--color-accent-indigo: oklch(55.64% 0.2 278.15deg);
+--color-accent-mint: oklch(85.14% 0.11 192.43deg);
+--color-accent-purple: oklch(65.6% 0.23 312.43deg);
+--color-accent-pink: oklch(65.77% 0.23 16.02deg);
+--color-text-accent-brand: oklch(0% 0 none);
+      }
+    8:X
+0:{"P":null,"c":["","featured-on",""],"q":"","i":false,"f":[[["",{"children":["(main)",{"children":["featured-on",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xadyejl0yf1s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1en9xscnugud5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/41muofrudyho6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/42eq4julxis7w.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"light","className":"geist_20731f48-module__JT4_1a__variable","children":[["$","head",null,{"children":[["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6770354038"}],["$","link",null,{"rel":"icon","href":"/favicon.png","type":"image/png","sizes":"48x48"}],["$","link",null,{"rel":"icon","href":"/drop/identity/mark.svg","type":"image/svg+xml","sizes":"any"}],["$","meta",null,{"name":"theme-color","content":"#f6f6f4"}],["$","style",null,{"children":"$4"}]]}],"$L5"]}]]}],{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,null]},null,false,"$8"],"$L9",false]],"m":"$undefined","G":["$a",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ihATidt07VW4zVg2QKVe1"}
+b:I[2913,["/_next/static/chunks/41muofrudyho6.js","/_next/static/chunks/42eq4julxis7w.js"],"ThemeProvider"]
+c:I[805,["/_next/static/chunks/41muofrudyho6.js","/_next/static/chunks/42eq4julxis7w.js"],"Navbar"]
+d:I[5500,["/_next/static/chunks/41muofrudyho6.js","/_next/static/chunks/42eq4julxis7w.js"],"Image"]
+e:I[77152,["/_next/static/chunks/41muofrudyho6.js","/_next/static/chunks/42eq4julxis7w.js"],"WebsiteAnalytics"]
+f:I[97367,["/_next/static/chunks/2e2n0wy891_-d.js"],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:I[97367,["/_next/static/chunks/2e2n0wy891_-d.js"],"ViewportBoundary"]
+14:I[97367,["/_next/static/chunks/2e2n0wy891_-d.js"],"MetadataBoundary"]
+5:["$","body",null,{"children":[["$","a",null,{"className":"skipToContent","href":"#main-content","children":"Skip to main content"}],["$","$Lb",null,{"children":[["$","$Lc",null,{"links":[{"label":"How it works","href":"#features"},{"label":"Guides","href":"/guides/"},{"label":"Tools","href":"#browser-tools"},{"label":"Pricing","href":"/pricing/"},{"label":"Support","href":"/support/"}],"action":["$","a",null,{"href":"https://apps.apple.com/app/id6770354038","data-placement":"header","rel":"noopener","className":"download_action_button-module__bT0Qaa__downloadActionButton undefined","target":"_blank","children":[false,["$","span",null,{"className":"download_action_button-module__bT0Qaa__label","children":[false,["$","span",null,{"className":"download_action_button-module__bT0Qaa__downloadLabel","children":"Download Drop"}]]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"compact_footer-module__i1N2Ta__compactFooter","children":[["$","div",null,{"className":"compact_footer-module__i1N2Ta__main","children":[["$","div",null,{"className":"compact_footer-module__i1N2Ta__appIcon","aria-hidden":"true","children":["$","span",null,{"className":"navbar-module__6qiM_q__brand","dir":"ltr","lang":"en","children":[["$","span",null,{"aria-hidden":"true"}],"Drop"]}]}],["$","ul",null,{"className":"compact_footer-module__i1N2Ta__links","children":[["$","li","/guides/",{"children":["$","a",null,{"href":"/guides/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Guides and tools"}]}],["$","li","/pricing/",{"children":["$","a",null,{"href":"/pricing/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Pricing"}]}],["$","li","/featured-on/",{"children":["$","a",null,{"href":"/featured-on/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Featured on"}]}],["$","li","https://twelve.tools",{"children":["$","a",null,{"href":"https://twelve.tools","className":"compact_footer-module__i1N2Ta__link","target":"_blank","rel":"noopener noreferrer","children":"Twelve Tools"}]}],["$","li","/release-notes/",{"children":["$","a",null,{"href":"/release-notes/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Release notes"}]}],["$","li","/privacy/",{"children":["$","a",null,{"href":"/privacy/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Privacy"}]}],["$","li","/support/",{"children":["$","a",null,{"href":"/support/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Support"}]}],["$","li","/terms/",{"children":["$","a",null,{"href":"/terms/","className":"compact_footer-module__i1N2Ta__link","target":"_self","rel":"$undefined","children":"Terms of Use"}]}]]}]]}],["$","a",null,{"className":"compact_footer-module__i1N2Ta__directoryBadge","href":"https://submityourai.com/","rel":"nofollow","children":["$","$Ld",null,{"unoptimized":true,"src":"/directories/submityourai.com/assets/badges/featured-dark.svg","alt":"Featured on Submit Your AI Tool","width":220,"height":54,"referrerPolicy":"no-referrer"}]}],["$","div",null,{"className":"compact_footer-module__i1N2Ta__footnotes","children":[["$","div",null,{"className":"$undefined","children":"© 2026 Aiden Arnold. All rights reserved."}],["$","div",null,{"className":"$undefined","children":["Website is built with"," ",["$","a",null,{"target":"_blank","href":"https://appview.dev","children":"AppView"}]]}]]}],["$","span",null,{"className":"scenicWordmark","aria-hidden":"true","lang":"en","dir":"ltr","children":"Drop"}]]}]]}],["$","$Le",null,{}]]}]
+6:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":[["$","main",null,{"className":"documentMain","id":"main-content","tabIndex":-1,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Featured on | Drop\",\"url\":\"https://dropanything.app/featured-on/\",\"description\":\"Find Drop on independent product directories.\",\"isPartOf\":{\"@type\":\"WebSite\",\"url\":\"https://dropanything.app/\",\"name\":\"Drop\"},\"inLanguage\":\"en\"}"}}],["$","div",null,{"className":"page-module__-hRLqG__page","children":[["$","p",null,{"children":"Drop"}],["$","h1",null,{"children":"Featured on"}],["$","ul",null,{"children":[["$","li","TheSaaSDir",{"children":["$","a",null,{"href":"https://thesaasdir.com/product/drop?ref=badge","rel":"dofollow","children":["$","$Ld",null,{"unoptimized":true,"src":"/directories/thesaasdir.com/badge/drop.svg","alt":"TheSaaSDir","width":182,"height":46,"referrerPolicy":"no-referrer"}]}]}],["$","li","SaaSLineup",{"children":["$","a",null,{"href":"https://saaslineup.com/product/drop?ref=badge","rel":"dofollow","children":["$","$Ld",null,{"unoptimized":true,"src":"/directories/saaslineup.com/badge/drop.svg","alt":"SaaSLineup","width":182,"height":46,"referrerPolicy":"no-referrer"}]}]}],["$","li","IndieLineup",{"children":["$","a",null,{"href":"https://indielineup.com/product/drop?ref=badge","rel":"dofollow","children":["$","$Ld",null,{"unoptimized":true,"src":"/directories/indielineup.com/badge/drop.svg","alt":"IndieLineup","width":182,"height":46,"referrerPolicy":"no-referrer"}]}]}]]}]]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}]
+9:["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","div",null,{"hidden":true,"children":["$","$L14",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":"$L15"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+8:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+15:[["$","title","0",{"children":"Featured on | Drop"}],["$","meta","1",{"name":"description","content":"Find Drop on independent product directories."}],["$","meta","2",{"name":"referrer","content":"strict-origin"}],["$","link","3",{"rel":"canonical","href":"https://dropanything.app/featured-on/"}],["$","meta","4",{"name":"google-site-verification","content":"vl5AgK-w9Hsaj8c7tfGoDKaD7jQvS-oX9QNXcu6bsy8"}],["$","meta","5",{"property":"og:title","content":"Featured on | Drop"}],["$","meta","6",{"property":"og:description","content":"Find Drop on independent product directories."}],["$","meta","7",{"property":"og:url","content":"https://dropanything.app/featured-on/"}],["$","meta","8",{"property":"og:site_name","content":"Drop"}],["$","meta","9",{"property":"og:image","content":"https://dropanything.app/og-preview.png"}],["$","meta","10",{"property":"og:image:width","content":"1280"}],["$","meta","11",{"property":"og:image:height","content":"720"}],["$","meta","12",{"property":"og:image:alt","content":"Drop — Give your internet a memory. AI for your saved links, screenshots and notes."}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Featured on | Drop"}],["$","meta","16",{"name":"twitter:description","content":"Find Drop on independent product directories."}],["$","meta","17",{"name":"twitter:image","content":"https://dropanything.app/og-preview.png"}]]

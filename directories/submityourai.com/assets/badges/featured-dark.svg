@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="54" viewBox="0 0 220 54" role="img" aria-label="Featured on SubmitYourAI">
+  <rect x=".5" y=".5" width="219" height="53" rx="12" fill="#0c0e15" stroke="#2a2e3a"/>
+  <rect x="12" y="11" width="32" height="32" rx="9" fill="#c8ff3e"/>
+  <path d="M28 34V21M22.5 26.5 28 21l5.5 5.5" fill="none" stroke="#0b0f02" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36.5" cy="18.5" r="2" fill="#0b0f02"/>
+  <text x="56" y="23" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#8b90a3">FEATURED ON</text>
+  <text x="56" y="41" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="-.4" fill="#eef0f6">Submit<tspan fill="#c8ff3e">Your</tspan>AI</text>
+  <path d="M197 21l3 6 6 .9-4.4 4.2 1 6-5.6-3-5.6 3 1-6-4.4-4.2 6-.9z" fill="#c8ff3e"/>
+</svg>
