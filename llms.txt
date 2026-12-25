@@ -14,6 +14,9 @@
 ## Decisions and examples
 - [Free iPhone bookmark manager with shared collections and iCloud sync](https://dropanything.app/guides/free-icloud-bookmark-manager-iphone/) — Both people can edit in Drop for free. Each needs their own Apple Account with iCloud Drive enabled.
 
+- [Save all Safari tabs before closing them](https://dropanything.app/guides/save-all-safari-tabs-iphone/)
+- [Reopen a closed Safari tab](https://dropanything.app/guides/reopen-closed-safari-tabs-iphone/)
+- [Read webpages offline on iPhone](https://dropanything.app/guides/safari-reading-list-offline-iphone/)
 - [How to organize screenshots on iPhone](https://dropanything.app/guides/organize-screenshots-iphone/)
 - [Do you need an AI bookmark manager on iPhone?](https://dropanything.app/guides/ai-bookmark-manager-iphone/)
 - [How to save Instagram and TikTok links together on iPhone](https://dropanything.app/guides/save-social-posts-iphone/)
