@@ -17,6 +17,7 @@
 - [How to make a shared wishlist on iPhone for free](https://dropanything.app/guides/shared-wishlist-iphone/)
 - [How to find a saved link when you forget its title](https://dropanything.app/guides/find-saved-link-with-ai-iphone/)
 - [Raindrop.io alternatives for iPhone: Drop, Anybox or GoodLinks?](https://dropanything.app/guides/raindrop-io-alternatives-iphone/)
+- [Free wishlist generator](https://dropanything.app/tools/wishlist/) — Turn product links into a list to copy or share locally. No account required.
 - [Save all Safari tabs before closing them](https://dropanything.app/guides/save-all-safari-tabs-iphone/)
 - [Reopen a closed Safari tab](https://dropanything.app/guides/reopen-closed-safari-tabs-iphone/)
 - [Read webpages offline on iPhone](https://dropanything.app/guides/safari-reading-list-offline-iphone/)
