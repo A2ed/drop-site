@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1t85sh2h8-34x.css","style"]
+:HL["/_next/static/chunks/199fiyr8pc0a3.css","style"]
 :HL["/_next/static/chunks/1en9xscnugud5.css","style"]
 :HL["/_next/static/media/geist_latin-s.p.20f3xrkj613ah.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(main)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"guides","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"shared-wishlist-iphone","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"jYMCRv2AcMHvq-W3FUYP4"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(main)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"guides","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"shared-wishlist-iphone","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"JNbKwbwPHEj8oRMcUjSTa"}
